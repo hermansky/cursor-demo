@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nokia 3410 - Snake Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="phone-container">
+        <div class="phone-body">
+            <!-- Phone Screen -->
+            <div class="phone-screen">
+                <div class="screen-header">
+                    <div class="signal-bars">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </div>
+                    <div class="battery">
+                        <span class="battery-level"></span>
+                    </div>
+                </div>
+                
+                <div class="game-info">
+                    <div class="score">Score: <span id="score">0</span></div>
+                    <div class="high-score">Best: <span id="highScore">0</span></div>
+                </div>
+                
+                <canvas id="gameCanvas" width="168" height="168"></canvas>
+                
+                <div class="game-controls">
+                    <div id="gameStatus">Press START to play</div>
+                </div>
+            </div>
+            
+            <!-- Phone Buttons -->
+            <div class="phone-buttons">
+                <div class="nokia-text">NOKIA</div>
+                
+                <div class="d-pad">
+                    <button class="arrow up" id="btnUp">▲</button>
+                    <button class="arrow left" id="btnLeft">◄</button>
+                    <button class="arrow center" id="btnCenter">●</button>
+                    <button class="arrow right" id="btnRight">►</button>
+                    <button class="arrow down" id="btnDown">▼</button>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="action-btn" id="btnStart">START</button>
+                    <button class="action-btn" id="btnPause">PAUSE</button>
+                </div>
+                
+                <div class="number-pad">
+                    <button class="num-btn">1</button>
+                    <button class="num-btn">2</button>
+                    <button class="num-btn">3</button>
+                    <button class="num-btn">4</button>
+                    <button class="num-btn">5</button>
+                    <button class="num-btn">6</button>
+                    <button class="num-btn">7</button>
+                    <button class="num-btn">8</button>
+                    <button class="num-btn">9</button>
+                    <button class="num-btn">*</button>
+                    <button class="num-btn">0</button>
+                    <button class="num-btn">#</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="{{ url_for('static', filename='game.js') }}"></script>
+</body>
+</html>
